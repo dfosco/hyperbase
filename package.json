@@ -18,7 +18,7 @@
     "@dfosco/statefully": "0.2.1",
     "@primer/octicons-react": "19.40.0",
     "@tailwindcss/postcss": "4.2.2",
-    "design-notebook": "https://codeload.github.com/dfosco/design-notebook/tar.gz/6c4ebf6cb39dc9b47daa92beece6cf53a8c63cbf",
+    "design-notebook": "https://codeload.github.com/dfosco/design-notebook/tar.gz/d546ac6359af231498b3b1e955880d880e80be28",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "tailwindcss": "4.2.2"
