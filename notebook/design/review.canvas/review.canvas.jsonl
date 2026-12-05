@@ -1,0 +1,4 @@
+{"event":"canvas_created","formatVersion":1,"canvasId":"prototype-review","title":"Prototype review","width":1500,"height":920,"widgets":[],"sources":[],"connectors":[]}
+{"event":"widget_added","widget":{"id":"loopline","type":"prototype","position":{"x":32,"y":32},"props":{"artifactId":"loopline-signup","width":680,"height":690}}}
+{"event":"widget_added","widget":{"id":"silo","type":"prototype","position":{"x":760,"y":32},"props":{"artifactId":"silo-dashboard","width":700,"height":690}}}
+{"event":"widget_added","widget":{"id":"review-note","type":"sticky-note","position":{"x":32,"y":756},"props":{"text":"Try the signup flow and create a sample project. Use the notebook sidebar to open either prototype on its own.","width":350,"height":120}}}

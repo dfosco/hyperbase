@@ -1,14 +1,6 @@
-.hypercanvas/
-.storyboard/
-publish/
-node_modules/
-# Hypercanvas portable Notebook runtime
-node_modules/
-dist/
-.hypercanvas/
-.storyboard/
-!vendor/
-!vendor/hypercanvas/
-!vendor/hypercanvas/dist/
-!vendor/hypercanvas/dist/notebook/
-!vendor/hypercanvas/dist/notebook/**
+/node_modules/
+/backstage/dist/
+/backstage/.agents/
+/.hypercanvas/
+/.storyboard/
+.DS_Store

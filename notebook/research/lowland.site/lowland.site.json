@@ -1,0 +1,17 @@
+{
+  "formatVersion": 1,
+  "id": "lowland-site",
+  "title": "Lowland website",
+  "published": {
+    "url": "https://dfosco.github.io/tiny-canvas/site"
+  },
+  "views": [
+    {
+      "id": "home",
+      "title": "Home",
+      "path": "/",
+      "publishedUrl": "https://dfosco.github.io/tiny-canvas/site",
+      "screenshot": "assets/lowland-home.png"
+    }
+  ]
+}

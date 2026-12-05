@@ -1,3 +1,0 @@
-# @hypercanvas/hyperbase
-
-## null
